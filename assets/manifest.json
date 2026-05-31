@@ -1,0 +1,31 @@
+{
+  "characters": {
+    "guard": {
+      "baseModel": "/var/games/game-20260531-409b0126/assets/characters/guard/guard.glb",
+      "rigTaskId": "library:2198fb00f76d0a128690cb3279805df7b4bfa39a2af6619d415868e083bf4acc",
+      "animations": {
+        "ual1_Idle": "/var/games/game-20260531-409b0126/assets/characters/guard/guard_animations.tres",
+        "ual1_Idle_LookAround": "/var/games/game-20260531-409b0126/assets/characters/guard/guard_animations.tres",
+        "ual1_Walk": "/var/games/game-20260531-409b0126/assets/characters/guard/guard_animations.tres",
+        "ual1_Sprint": "/var/games/game-20260531-409b0126/assets/characters/guard/guard_animations.tres",
+        "ual1_Hit_Chest": "/var/games/game-20260531-409b0126/assets/characters/guard/guard_animations.tres",
+        "ual1_Death01": "/var/games/game-20260531-409b0126/assets/characters/guard/guard_animations.tres"
+      }
+    }
+  },
+  "props": {
+    "helicopter": {
+      "model": "/var/games/game-20260531-409b0126/assets/props/vehicles/helicopter.glb",
+      "taskId": "library:239ce77ce91ac9d6c2dccb6292dc336d397912df6ac959119e3dfff2f1ab0e28"
+    },
+    "radar_dish": {
+      "model": "/var/games/game-20260531-409b0126/assets/props/decorations/radar_dish.glb",
+      "taskId": "library:775bfd54dd241cc1954544bddd0591656f886510dd9f29798c4501a5b7988ecc"
+    },
+    "fuel_tank": {
+      "model": "/var/games/game-20260531-409b0126/assets/props/containers/fuel_tank.glb",
+      "taskId": "18790c26-fcb6-4652-973d-f1ee25db138e"
+    }
+  },
+  "environment": {}
+}

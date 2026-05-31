@@ -1,0 +1,13 @@
+
+=== dispatch_storefront_kit @ 2026-05-31T07:18:47.210Z (items=3) ===
+[storefront-worker] PID=60166 outputDir=/var/games/game-20260531-409b0126 items=3
+[ImageGenerator] Generating image: Full-bleed 3:4 PORTRAIT video game box art (taller than wide), edge-to-edge with...
+[ImageGenerator] output=/var/games/game-20260531-409b0126/assets/ui/cover_raw.png model=openai/gpt-image-2
+[ImageGenerator] Generating image: Full-bleed ULTRA-WIDE 3:1 cinematic game store hero banner (think IMAX letterbox...
+[ImageGenerator] output=/var/games/game-20260531-409b0126/assets/ui/banner_raw.png model=openai/gpt-image-2
+[ImageGenerator] Generating image: Square 1:1 mobile/desktop APP ICON for a Stealth Infiltration game with a iconic...
+[ImageGenerator] output=/var/games/game-20260531-409b0126/assets/ui/app_icon_raw.png model=openai/gpt-image-2
+[ImageGenerator] Fal call completed in 21127ms (21.1s)
+[ImageGenerator] Fal call completed in 23247ms (23.2s)
+[ImageGenerator] Fal call completed in 23674ms (23.7s)
+[storefront-worker] done: complete (3/3 succeeded)

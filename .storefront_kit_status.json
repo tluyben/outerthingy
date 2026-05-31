@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "started_at": "2026-05-31T07:18:47.210Z",
+  "pid": 60166,
+  "items": [
+    {
+      "type": "cover",
+      "success": true,
+      "path": "/var/games/game-20260531-409b0126/assets/ui/cover.webp",
+      "smallPath": "/var/games/game-20260531-409b0126/assets/ui/cover_sm.webp"
+    },
+    {
+      "type": "banner",
+      "success": true,
+      "path": "/var/games/game-20260531-409b0126/assets/ui/banner.webp"
+    },
+    {
+      "type": "app_icon",
+      "success": true,
+      "path": "/var/games/game-20260531-409b0126/assets/ui/app_icon.webp"
+    }
+  ],
+  "updated_at": "2026-05-31T07:19:11.535Z"
+}

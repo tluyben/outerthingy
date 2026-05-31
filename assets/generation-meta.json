@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "assets": {
+    "assets/ui/title_poster.webp": {
+      "tool": "mcp__game-assets__generate_2d_images_batch",
+      "primary_prompt": "lone special-ops infiltrator approaching a sprawling desert military fortress at dusk, watchtowers, barracks, sand dunes, searchlights sweeping, retro low-poly MSX-era war aesthetic, Stealth Infiltration, tense, modern, infiltrator, watchtower, barracks, desert dunes, searchlight",
+      "raw_input": {
+        "type": "title_poster",
+        "gameName": "OUTER HEAVEN",
+        "theme": "lone special-ops infiltrator approaching a sprawling desert military fortress at dusk, watchtowers, barracks, sand dunes, searchlights sweeping, retro low-poly MSX-era war aesthetic",
+        "genre": "Stealth Infiltration",
+        "style": "modern",
+        "mood": "tense",
+        "elements": [
+          "infiltrator",
+          "watchtower",
+          "barracks",
+          "desert dunes",
+          "searchlight"
+        ]
+      },
+      "tool_use_id": "toolu_01KVaaadWPYQMAXnrd38hg82",
+      "updated_at": "2026-05-31T07:19:15.273751"
+    },
+    "assets/ui/loading_screen.png": {
+      "tool": "mcp__game-assets__generate_2d_images_batch",
+      "primary_prompt": "desert military base perimeter fence and watchtower silhouettes against a dusk sky with first stars, distant barracks, low-poly retro war aesthetic, modern",
+      "raw_input": {
+        "type": "loading_screen",
+        "gameName": "OUTER HEAVEN",
+        "theme": "desert military base perimeter fence and watchtower silhouettes against a dusk sky with first stars, distant barracks, low-poly retro war aesthetic",
+        "style": "modern",
+        "includeProgressBar": true
+      },
+      "tool_use_id": "toolu_01KVaaadWPYQMAXnrd38hg82",
+      "updated_at": "2026-05-31T07:19:15.273751"
+    },
+    "assets/textures/backgrounds/menu_background.png": {
+      "tool": "mcp__game-assets__generate_2d_images_batch",
+      "primary_prompt": "panoramic desert military fortress at dusk seen from the dunes, watchtowers and barracks under an amber-and-violet starry sky, low-poly retro war aesthetic, atmospheric haze, no text, no logos, tense, modern, watchtowers, barracks, sand dunes, dusk sky, searchlight",
+      "raw_input": {
+        "type": "background",
+        "name": "menu_background",
+        "theme": "panoramic desert military fortress at dusk seen from the dunes, watchtowers and barracks under an amber-and-violet starry sky, low-poly retro war aesthetic, atmospheric haze, no text, no logos",
+        "style": "modern",
+        "perspective": "first-person",
+        "mood": "tense",
+        "elements": [
+          "watchtowers",
+          "barracks",
+          "sand dunes",
+          "dusk sky",
+          "searchlight"
+        ]
+      },
+      "tool_use_id": "toolu_01KVaaadWPYQMAXnrd38hg82",
+      "updated_at": "2026-05-31T07:19:15.273751"
+    },
+    "assets/ui/wordmark_title.png": {
+      "tool": "mcp__game-assets__generate_ui_kit",
+      "primary_prompt": "OUTER HEAVEN \u2014 Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive).",
+      "raw_input": {
+        "element": {
+          "id": "wordmark_title",
+          "type": "wordmark",
+          "size": {
+            "width": 900,
+            "height": 300
+          },
+          "aspect": "wide_3_1",
+          "label": "OUTER HEAVEN"
+        },
+        "kit_styleBrief": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive)."
+      },
+      "tool_use_id": "toolu_01TujdvaYm8LptwXhU6vdNfp",
+      "updated_at": "2026-05-31T07:44:48.182568"
+    },
+    "assets/ui/btn_play.png": {
+      "tool": "mcp__game-assets__generate_ui_kit",
+      "primary_prompt": "Infiltrate \u2014 Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive).",
+      "raw_input": {
+        "element": {
+          "id": "btn_play",
+          "type": "button_9slice",
+          "size": {
+            "width": 256,
+            "height": 96
+          },
+          "aspect": "wide_3_1",
+          "label": "Infiltrate"
+        },
+        "kit_styleBrief": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive)."
+      },
+      "tool_use_id": "toolu_01TujdvaYm8LptwXhU6vdNfp",
+      "updated_at": "2026-05-31T07:44:48.182568"
+    },
+    "assets/ui/btn_quit.png": {
+      "tool": "mcp__game-assets__generate_ui_kit",
+      "primary_prompt": "Abort \u2014 Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive).",
+      "raw_input": {
+        "element": {
+          "id": "btn_quit",
+          "type": "button_9slice",
+          "size": {
+            "width": 256,
+            "height": 96
+          },
+          "aspect": "wide_3_1",
+          "label": "Abort"
+        },
+        "kit_styleBrief": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive)."
+      },
+      "tool_use_id": "toolu_01TujdvaYm8LptwXhU6vdNfp",
+      "updated_at": "2026-05-31T07:44:48.182568"
+    },
+    "assets/ui/panel_main.png": {
+      "tool": "mcp__game-assets__generate_ui_kit",
+      "primary_prompt": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive).",
+      "raw_input": {
+        "element": {
+          "id": "panel_main",
+          "type": "panel_9slice",
+          "size": {
+            "width": 480,
+            "height": 360
+          },
+          "aspect": "landscape_4_3"
+        },
+        "kit_styleBrief": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive)."
+      },
+      "tool_use_id": "toolu_01TujdvaYm8LptwXhU6vdNfp",
+      "updated_at": "2026-05-31T07:44:48.182568"
+    },
+    "assets/ui/panel_hud.png": {
+      "tool": "mcp__game-assets__generate_ui_kit",
+      "primary_prompt": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive).",
+      "raw_input": {
+        "element": {
+          "id": "panel_hud",
+          "type": "panel_9slice",
+          "size": {
+            "width": 480,
+            "height": 160
+          },
+          "aspect": "wide_3_1"
+        },
+        "kit_styleBrief": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive)."
+      },
+      "tool_use_id": "toolu_01TujdvaYm8LptwXhU6vdNfp",
+      "updated_at": "2026-05-31T07:44:48.182568"
+    },
+    "assets/ui/icon_health.png": {
+      "tool": "mcp__game-assets__generate_ui_kit",
+      "primary_prompt": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive).",
+      "raw_input": {
+        "element": {
+          "id": "icon_health",
+          "type": "icon",
+          "size": {
+            "width": 128,
+            "height": 128
+          },
+          "aspect": "square"
+        },
+        "kit_styleBrief": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive)."
+      },
+      "tool_use_id": "toolu_01TujdvaYm8LptwXhU6vdNfp",
+      "updated_at": "2026-05-31T07:44:48.182568"
+    },
+    "assets/ui/icon_alert.png": {
+      "tool": "mcp__game-assets__generate_ui_kit",
+      "primary_prompt": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive).",
+      "raw_input": {
+        "element": {
+          "id": "icon_alert",
+          "type": "icon",
+          "size": {
+            "width": 128,
+            "height": 128
+          },
+          "aspect": "square"
+        },
+        "kit_styleBrief": "Sleek modern military command UI: clean matte gunmetal and olive-drab surfaces, crisp sharp beveled edges, subtle tactical amber accent line, high-contrast modern stenciled sans-serif lettering, high-tech and minimal. No pixelation, no retro grit, no canvas texture. Buttons look like solid raised tactical panels; panels are flat matte HUD plates (passive)."
+      },
+      "tool_use_id": "toolu_01TujdvaYm8LptwXhU6vdNfp",
+      "updated_at": "2026-05-31T07:44:48.182568"
+    },
+    "assets/textures/nature/desert_sand.png": {
+      "tool": "mcp__game-assets__generate_textures_batch",
+      "primary_prompt": "Fine windswept desert sand with subtle dune ripples, warm tan and beige, soft natural grain, realistic high detail",
+      "raw_input": {
+        "name": "desert_sand",
+        "prompt": "Fine windswept desert sand with subtle dune ripples, warm tan and beige, soft natural grain, realistic high detail",
+        "category": "nature",
+        "style": "realistic",
+        "seamless": true,
+        "size": "1024"
+      },
+      "tool_use_id": "toolu_01CrBWnMTJHZMbtcwvpWdoFk",
+      "updated_at": "2026-05-31T07:43:29.843597"
+    },
+    "assets/textures/stone/desert_rock.png": {
+      "tool": "mcp__game-assets__generate_textures_batch",
+      "primary_prompt": "Rough rocky desert ground, weathered sandstone and gravel, tan and grey-brown stones embedded in dirt, realistic high detail",
+      "raw_input": {
+        "name": "desert_rock",
+        "prompt": "Rough rocky desert ground, weathered sandstone and gravel, tan and grey-brown stones embedded in dirt, realistic high detail",
+        "category": "stone",
+        "style": "realistic",
+        "seamless": true,
+        "size": "1024"
+      },
+      "tool_use_id": "toolu_01CrBWnMTJHZMbtcwvpWdoFk",
+      "updated_at": "2026-05-31T07:43:29.843597"
+    },
+    "assets/textures/surfaces/cracked_earth.png": {
+      "tool": "mcp__game-assets__generate_textures_batch",
+      "primary_prompt": "Dry cracked desert hardpan earth, sun-baked clay with cracks, dusty brown, realistic high detail",
+      "raw_input": {
+        "name": "cracked_earth",
+        "prompt": "Dry cracked desert hardpan earth, sun-baked clay with cracks, dusty brown, realistic high detail",
+        "category": "surfaces",
+        "style": "realistic",
+        "seamless": true,
+        "size": "1024"
+      },
+      "tool_use_id": "toolu_01CrBWnMTJHZMbtcwvpWdoFk",
+      "updated_at": "2026-05-31T07:43:29.843597"
+    },
+    "assets/textures/walls/military_concrete.png": {
+      "tool": "mcp__game-assets__generate_textures_batch",
+      "primary_prompt": "Weathered military concrete wall, grey with faint stains, scuffs and hairline cracks, slightly dirty, realistic high detail",
+      "raw_input": {
+        "name": "military_concrete",
+        "prompt": "Weathered military concrete wall, grey with faint stains, scuffs and hairline cracks, slightly dirty, realistic high detail",
+        "category": "walls",
+        "style": "realistic",
+        "seamless": true,
+        "size": "1024"
+      },
+      "tool_use_id": "toolu_01CrBWnMTJHZMbtcwvpWdoFk",
+      "updated_at": "2026-05-31T07:43:29.843597"
+    },
+    "assets/textures/metal/corrugated_metal.png": {
+      "tool": "mcp__game-assets__generate_textures_batch",
+      "primary_prompt": "Corrugated galvanized steel sheet, olive-grey painted metal with rust streaks and bolt seams, ridged panels, realistic high detail",
+      "raw_input": {
+        "name": "corrugated_metal",
+        "prompt": "Corrugated galvanized steel sheet, olive-grey painted metal with rust streaks and bolt seams, ridged panels, realistic high detail",
+        "category": "metal",
+        "style": "realistic",
+        "seamless": true,
+        "size": "1024"
+      },
+      "tool_use_id": "toolu_01CrBWnMTJHZMbtcwvpWdoFk",
+      "updated_at": "2026-05-31T07:43:29.843597"
+    },
+    "assets/textures/wood/crate_wood.png": {
+      "tool": "mcp__game-assets__generate_textures_batch",
+      "primary_prompt": "Military supply crate wood planks, weathered olive-stained timber with metal bands, stencil paint marks, realistic high detail",
+      "raw_input": {
+        "name": "crate_wood",
+        "prompt": "Military supply crate wood planks, weathered olive-stained timber with metal bands, stencil paint marks, realistic high detail",
+        "category": "wood",
+        "style": "realistic",
+        "seamless": true,
+        "size": "1024"
+      },
+      "tool_use_id": "toolu_01CrBWnMTJHZMbtcwvpWdoFk",
+      "updated_at": "2026-05-31T07:43:29.843597"
+    },
+    "assets/textures/fabric/sandbag_canvas.png": {
+      "tool": "mcp__game-assets__generate_textures_batch",
+      "primary_prompt": "Stacked sandbags, coarse tan burlap canvas sacks packed with sand, military fortification, realistic high detail",
+      "raw_input": {
+        "name": "sandbag_canvas",
+        "prompt": "Stacked sandbags, coarse tan burlap canvas sacks packed with sand, military fortification, realistic high detail",
+        "category": "fabric",
+        "style": "realistic",
+        "seamless": true,
+        "size": "1024"
+      },
+      "tool_use_id": "toolu_01CrBWnMTJHZMbtcwvpWdoFk",
+      "updated_at": "2026-05-31T07:43:29.843597"
+    },
+    "assets/textures/metal/painted_drum.png": {
+      "tool": "mcp__game-assets__generate_textures_batch",
+      "primary_prompt": "Olive drab painted steel fuel drum surface, metal with rust spots, ribbed bands, military, realistic high detail",
+      "raw_input": {
+        "name": "painted_drum",
+        "prompt": "Olive drab painted steel fuel drum surface, metal with rust spots, ribbed bands, military, realistic high detail",
+        "category": "metal",
+        "style": "realistic",
+        "seamless": true,
+        "size": "1024"
+      },
+      "tool_use_id": "toolu_01CrBWnMTJHZMbtcwvpWdoFk",
+      "updated_at": "2026-05-31T07:43:29.843597"
+    },
+    "assets/characters/guard/guard.glb": {
+      "tool": "mcp__game-3d-models__generate_characters_batch",
+      "primary_prompt": "A modern military base guard soldier in olive-drab combat fatigues, tactical vest, and a combat helmet, sturdy boots, neutral patrol posture. Full body, T-pose, arms out, complete silhouette from head to toe, standing upright.",
+      "raw_input": {
+        "name": "guard",
+        "prompt": "A modern military base guard soldier in olive-drab combat fatigues, tactical vest, and a combat helmet, sturdy boots, neutral patrol posture. Full body, T-pose, arms out, complete silhouette from head to toe, standing upright.",
+        "style": "stylized"
+      },
+      "tool_use_id": "toolu_01199oY4jbrFK2a9X1KSbBtm",
+      "updated_at": "2026-05-31T07:52:45.357975"
+    },
+    "assets/audio/sfx/enemy/enemy_spotted.mp3": {
+      "tool": "mcp__game-audio__generate_audio_batch",
+      "primary_prompt": "Sharp tense alert sting \u2014 a sudden metallic stab with a fast rising synth, the dramatic moment an enemy spots you",
+      "raw_input": {
+        "type": "sfx",
+        "name": "spotted",
+        "category": "enemy",
+        "description": "Sharp tense alert sting \u2014 a sudden metallic stab with a fast rising synth, the dramatic moment an enemy spots you",
+        "duration": 1.2
+      },
+      "tool_use_id": "toolu_01UzrKv9wrGJcSqz4N96yVTZ",
+      "updated_at": "2026-05-31T07:52:50.712061"
+    },
+    "assets/audio/sfx/environment/environment_alarm.mp3": {
+      "tool": "mcp__game-audio__generate_audio_batch",
+      "primary_prompt": "Military base alarm klaxon \u2014 a looping warning siren blare, urgent and electronic",
+      "raw_input": {
+        "type": "sfx",
+        "name": "alarm",
+        "category": "environment",
+        "description": "Military base alarm klaxon \u2014 a looping warning siren blare, urgent and electronic",
+        "duration": 3
+      },
+      "tool_use_id": "toolu_01UzrKv9wrGJcSqz4N96yVTZ",
+      "updated_at": "2026-05-31T07:52:50.712061"
+    },
+    "assets/audio/sfx/enemy/enemy_caution.mp3": {
+      "tool": "mcp__game-audio__generate_audio_batch",
+      "primary_prompt": "Short subtle suspicious alert blip \u2014 a soft questioning two-tone beep, an enemy hears something",
+      "raw_input": {
+        "type": "sfx",
+        "name": "caution",
+        "category": "enemy",
+        "description": "Short subtle suspicious alert blip \u2014 a soft questioning two-tone beep, an enemy hears something",
+        "duration": 0.7
+      },
+      "tool_use_id": "toolu_01UzrKv9wrGJcSqz4N96yVTZ",
+      "updated_at": "2026-05-31T07:52:50.712061"
+    },
+    "assets/audio/ambient/ambient_desert_desert_wind.mp3": {
+      "tool": "mcp__game-audio__generate_audio_batch",
+      "primary_prompt": "Quiet desert night wind, soft sustained breeze with faint distant atmosphere, calm and tense",
+      "raw_input": {
+        "type": "ambient",
+        "name": "desert_wind",
+        "environment": "desert",
+        "description": "Quiet desert night wind, soft sustained breeze with faint distant atmosphere, calm and tense",
+        "duration": 20
+      },
+      "tool_use_id": "toolu_01UzrKv9wrGJcSqz4N96yVTZ",
+      "updated_at": "2026-05-31T07:52:50.712061"
+    },
+    "assets/props/decorations/radar_dish.glb": {
+      "tool": "mcp__game-3d-models__generate_props_batch",
+      "primary_prompt": "A military radar satellite dish on a sturdy rotating base mount, white and grey panels with a lattice antenna, detailed mechanical pivot, realistic",
+      "raw_input": {
+        "name": "radar_dish",
+        "category": "decorations",
+        "prompt": "A military radar satellite dish on a sturdy rotating base mount, white and grey panels with a lattice antenna, detailed mechanical pivot, realistic",
+        "style": "realistic"
+      },
+      "tool_use_id": "toolu_017fJvga6hQVAhNagCZGhE9f",
+      "updated_at": "2026-05-31T08:11:15.352499"
+    },
+    "assets/props/containers/fuel_tank.glb": {
+      "tool": "mcp__game-3d-models__generate_props_batch",
+      "primary_prompt": "A large cylindrical industrial fuel storage tank, olive-green painted steel with rust streaks, external pipes, ladder and railing on top, realistic military depot",
+      "raw_input": {
+        "name": "fuel_tank",
+        "category": "containers",
+        "prompt": "A large cylindrical industrial fuel storage tank, olive-green painted steel with rust streaks, external pipes, ladder and railing on top, realistic military depot",
+        "style": "realistic"
+      },
+      "tool_use_id": "toolu_017fJvga6hQVAhNagCZGhE9f",
+      "updated_at": "2026-05-31T08:11:15.352499"
+    },
+    "assets/props/vehicles/helicopter.glb": {
+      "tool": "mcp__game-3d-models__generate_props_batch",
+      "primary_prompt": "A modern military transport helicopter, olive-drab, parked with rotor blades, detailed cockpit and landing skids, realistic",
+      "raw_input": {
+        "name": "helicopter",
+        "category": "vehicles",
+        "prompt": "A modern military transport helicopter, olive-drab, parked with rotor blades, detailed cockpit and landing skids, realistic",
+        "style": "realistic"
+      },
+      "tool_use_id": "toolu_017fJvga6hQVAhNagCZGhE9f",
+      "updated_at": "2026-05-31T08:11:15.352499"
+    },
+    "assets/audio/sfx/weapon/weapon_gunshot.mp3": {
+      "tool": "mcp__game-audio__generate_audio_batch",
+      "primary_prompt": "Single suppressed rifle shot \u2014 a sharp muffled crack with a short metallic tail, military",
+      "raw_input": {
+        "type": "sfx",
+        "name": "gunshot",
+        "category": "weapon",
+        "description": "Single suppressed rifle shot \u2014 a sharp muffled crack with a short metallic tail, military",
+        "duration": 0.6
+      },
+      "tool_use_id": "toolu_01HzC7wUL4H6KAWTzKoRUy8Z",
+      "updated_at": "2026-05-31T08:33:12.971597"
+    },
+    "assets/audio/sfx/pickup/pickup_pickup.mp3": {
+      "tool": "mcp__game-audio__generate_audio_batch",
+      "primary_prompt": "Quick positive item pickup \u2014 a soft bright electronic blip with a gentle upward chime",
+      "raw_input": {
+        "type": "sfx",
+        "name": "pickup",
+        "category": "pickup",
+        "description": "Quick positive item pickup \u2014 a soft bright electronic blip with a gentle upward chime",
+        "duration": 0.6
+      },
+      "tool_use_id": "toolu_01HzC7wUL4H6KAWTzKoRUy8Z",
+      "updated_at": "2026-05-31T08:33:12.971597"
+    },
+    "assets/audio/sfx/pickup/pickup_keycard.mp3": {
+      "tool": "mcp__game-audio__generate_audio_batch",
+      "primary_prompt": "Access card acquired \u2014 a confident two-tone electronic confirmation beep, secure tech",
+      "raw_input": {
+        "type": "sfx",
+        "name": "keycard",
+        "category": "pickup",
+        "description": "Access card acquired \u2014 a confident two-tone electronic confirmation beep, secure tech",
+        "duration": 0.8
+      },
+      "tool_use_id": "toolu_01HzC7wUL4H6KAWTzKoRUy8Z",
+      "updated_at": "2026-05-31T08:33:12.971597"
+    },
+    "assets/audio/sfx/player/player_hit.mp3": {
+      "tool": "mcp__game-audio__generate_audio_batch",
+      "primary_prompt": "Player taking a bullet hit \u2014 a dull heavy body impact thud with a short low synth sting",
+      "raw_input": {
+        "type": "sfx",
+        "name": "hit",
+        "category": "player",
+        "description": "Player taking a bullet hit \u2014 a dull heavy body impact thud with a short low synth sting",
+        "duration": 0.6
+      },
+      "tool_use_id": "toolu_01HzC7wUL4H6KAWTzKoRUy8Z",
+      "updated_at": "2026-05-31T08:33:12.971597"
+    },
+    "assets/audio/sfx/player/player_takedown.mp3": {
+      "tool": "mcp__game-audio__generate_audio_batch",
+      "primary_prompt": "Silent stealth takedown \u2014 a quick muffled grapple and dull body thump with a brief cloth rustle, no voice",
+      "raw_input": {
+        "type": "sfx",
+        "name": "takedown",
+        "category": "player",
+        "description": "Silent stealth takedown \u2014 a quick muffled grapple and dull body thump with a brief cloth rustle, no voice",
+        "duration": 1
+      },
+      "tool_use_id": "toolu_01Gt11mZfqHXFfRURdn8G8ue",
+      "updated_at": "2026-05-31T08:42:22.429352"
+    }
+  }
+}

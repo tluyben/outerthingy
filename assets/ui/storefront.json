@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-31T07:27:12.780Z",
+  "tagline": "Infiltrate a desert fortress that rebuilds itself every mission. Stay unseen. Bring down Outer Heaven.",
+  "description": "**OUTER HEAVEN** is a first-person stealth infiltration game soaked in retro war-game atmosphere. A lone operative is dropped at the edge of the dunes with one objective: slip past the guards, breach the fortress, and dismantle it from the inside.\n\nEvery mission, the base is rebuilt from scratch — a fresh sprawl of sand, perimeter walls, watchtowers, barracks, and walled compounds. No two infiltrations are the same. Crouch through the shadows, time your movements, and stay out of the searchlights.\n\nScavenge as you go: **access cards** open deeper sectors, **weapons and ammo** keep you alive, and **rations** patch you up. Commandeer a **vehicle** to cross the open desert, then go quiet on foot when the walls close in.\n\nRendered in a faithful low-poly homage to the 8-bit war games of old — chunky pixels, a dusty olive-drab palette, and long dusk shadows.",
+  "theme": {
+    "color_theme": "sunset",
+    "font_family": "retro",
+    "border_radius": "none"
+  },
+  "category_slug": "stealth",
+  "tag_slugs": [
+    "stealth",
+    "first-person",
+    "procedural-generation",
+    "retro-8-bit",
+    "singleplayer",
+    "tense"
+  ]
+}
